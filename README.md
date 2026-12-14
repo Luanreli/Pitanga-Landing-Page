@@ -1,0 +1,52 @@
+# Pitanga · Landing Page
+
+Página de apresentação do **Pitanga**, um player de música para Windows que junta as músicas do celular e do computador numa biblioteca só.
+
+![Início da página](docs/site-inicio.png)
+
+## Para que serve esta página
+
+O código do Pitanga fica num repositório privado. Esta página é a **porta de entrada pública** do app: é por aqui que as pessoas conhecem o Pitanga e baixam o instalador.
+
+Ela existe para:
+
+- **Apresentar o app** em poucos segundos: o que ele é, para quem serve e por que vale a pena instalar.
+- **Mostrar as funções principais**: importar do celular, pastas monitoradas, letra sincronizada, miniplayer, modo karaokê e atalhos de teclado.
+- **Mostrar o app de verdade**, com capturas das telas reais em vez de ilustrações.
+- **Levar direto ao download**: os botões baixam o instalador mais recente publicado nas [Releases](https://github.com/Luanreli/Pitanga-Landing-Page/releases/latest) deste repositório, sem precisar de conta.
+- **Ajudar na instalação**, explicando o aviso do Windows que aparece em apps sem assinatura digital.
+
+## Como a página é organizada
+
+| Seção | O que mostra |
+|---|---|
+| Destaque | Frase de apresentação, botão **Baixar para Windows** e a biblioteca do app |
+| O que o Pitanga faz | Seis cartões com as funções principais |
+| Feito para ficar bonito na sua tela | Letra sincronizada, Tocando agora, tema Pitanga e miniplayer |
+| Como instalar | Três passos e um segundo botão de download |
+
+![Página completa](docs/site-completo.png)
+
+## No celular
+
+A página se adapta a telas pequenas: as colunas viram uma lista e o menu fica só com o botão **Baixar**.
+
+<p align="center">
+  <img src="docs/site-celular.png" width="300" alt="Página no celular" />
+</p>
+
+## Arquivos
+
+```
+index.html   página
+styles.css   estilos (mesmas cores e fontes do app)
+img/         logo, ícone e capturas do app
+docs/        imagens deste README
+```
+
+É uma página estática, sem dependências nem etapa de build: para publicar, basta hospedar os arquivos como estão.
+
+## Nova versão do app
+
+1. Publique o instalador numa nova Release deste repositório.
+2. No `index.html`, troque o nome do arquivo (`Pitanga-Setup-1.5.0.exe`) nos dois botões de download e o número da versão nos textos.
