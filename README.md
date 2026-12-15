@@ -38,15 +38,22 @@ A página se adapta a telas pequenas: as colunas viram uma lista e o menu fica s
 ## Arquivos
 
 ```
-index.html   página
-styles.css   estilos (mesmas cores e fontes do app)
-img/         logo, ícone e capturas do app
-docs/        imagens deste README
+index.html        página
+privacidade.html  como o app e o site tratam dados
+styles.css        estilos (mesmas cores e fontes do app)
+img/              logo, ícone, capturas do app e imagem de compartilhamento (og-pitanga.png, 1200×630)
+robots.txt        regras para buscadores
+sitemap.xml       páginas do site
+_headers          cache das imagens no Cloudflare Pages
+docs/             imagens deste README
 ```
 
 É uma página estática, sem dependências nem etapa de build: para publicar, basta hospedar os arquivos como estão.
 
 ## Nova versão do app
 
-1. Publique o instalador numa nova Release deste repositório.
-2. No `index.html`, troque o nome do arquivo (`Pitanga-Setup-1.5.0.exe`) nos dois botões de download e o número da versão nos textos.
+Os botões apontam para `releases/latest/download/Pitanga-Setup.exe`, então não precisam mudar.
+
+1. Crie a Release com dois arquivos iguais: `Pitanga-Setup-X.Y.Z.exe` e uma cópia chamada `Pitanga-Setup.exe`.
+2. No `index.html`, atualize o número da versão, o tamanho, o SHA-256 (`Get-FileHash`) e o `softwareVersion` do JSON-LD.
+3. Atualize a data em `sitemap.xml` e em `privacidade.html`, se ela mudar.

@@ -1,0 +1,30 @@
+name: Reportar um problema
+description: Algo não funcionou no Pitanga ou no site.
+labels: [bug]
+body:
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que aconteceu?
+      description: Conte o que você fez e o que apareceu na tela.
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que você esperava?
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do Pitanga
+      placeholder: "1.5.0"
+  - type: input
+    id: windows
+    attributes:
+      label: Versão do Windows
+      placeholder: "Windows 11 23H2"
+  - type: textarea
+    id: extra
+    attributes:
+      label: Capturas de tela ou arquivos
+      description: Opcional. Não envie músicas protegidas por direitos autorais.
