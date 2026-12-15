@@ -40,12 +40,13 @@ A página se adapta a telas pequenas: as colunas viram uma lista e o menu fica s
 ```
 index.html        página
 privacidade.html  como o app e o site tratam dados
+404.html          página de endereço inexistente (responde 404)
 styles.css        estilos (mesmas cores e fontes do app)
-img/              logo, ícone, capturas do app e imagem de compartilhamento (og-pitanga.png, 1200×630)
+img/              logo, ícone, capturas do app (WebP, com versão de 760 px) e imagem de compartilhamento (og-pitanga.png, 1200×630)
 robots.txt        regras para buscadores
 sitemap.xml       páginas do site
-_headers          cache das imagens no Cloudflare Pages
-docs/             imagens deste README
+_headers          cabeçalhos de segurança e cache no Cloudflare Pages
+docs/             imagens deste README e o guia de indexação (docs/indexacao.md)
 ```
 
 É uma página estática, sem dependências nem etapa de build: para publicar, basta hospedar os arquivos como estão.
