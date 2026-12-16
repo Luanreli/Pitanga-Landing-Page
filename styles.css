@@ -18,7 +18,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 84px;
+  scroll-padding-top: 118px;
 }
 
 body {
@@ -384,6 +384,89 @@ a {
 }
 .foot__links a:hover {
   color: var(--accent);
+}
+
+/* Assinatura do autor (Luan Machado) */
+.lm-credit {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px 10px;
+  padding: 0 20px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-2);
+}
+.lm-credit--top {
+  height: 34px;
+  flex-wrap: nowrap;
+  background: var(--text);
+  color: rgba(255, 255, 255, 0.72);
+}
+.lm-credit__name {
+  font-family: 'Segoe UI Variable Display', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  text-transform: none;
+  background: linear-gradient(95deg, #ffb35c 0%, var(--accent) 55%, #ff9a3d 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.lm-credit__links {
+  display: inline-flex;
+  gap: 6px;
+}
+.lm-credit__links a {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  color: inherit;
+  border: 1px solid currentColor;
+  transition: color 0.2s, background-color 0.2s, border-color 0.2s;
+}
+.lm-credit__links a:hover {
+  color: #fff;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.lm-credit__links svg {
+  width: 13px;
+  height: 13px;
+  fill: currentColor;
+}
+.lm-credit--footer {
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+.lm-credit--footer .lm-credit__name {
+  font-size: 19px;
+}
+.lm-credit--footer .lm-credit__links a {
+  width: 34px;
+  height: 34px;
+  color: var(--text-2);
+}
+.lm-credit--footer .lm-credit__links svg {
+  width: 16px;
+  height: 16px;
+}
+.foot > .lm-credit--footer:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+@media (max-width: 380px) {
+  .lm-credit {
+    letter-spacing: 0.06em;
+  }
 }
 
 /* Telas menores */
